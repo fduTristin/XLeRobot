@@ -1,0 +1,7 @@
+[submodule "openpi"]
+	path = openpi
+	url = https://github.com/fduTristin/openpi.git
+	branch = xlerobot/main
+[submodule "LeRobot"]
+	path = LeRobot
+	url = https://github.com/fduTristin/LeRobot.git
